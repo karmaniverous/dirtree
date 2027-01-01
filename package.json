@@ -72,7 +72,8 @@
   },
   "release-it": {
     "github": {
-      "release": true
+      "release": true,
+      "releaseName": "${name.split('/').pop()}@${version}"
     },
     "npm": {
       "publish": true
